@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Email Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🛡️ Phishing Email Detection</h1>
+        <p>AI-Powered Email Security Analyzer</p>
+    </header>
+
+    <main class="card">
+        <h2>Analyze Your Email</h2>
+
+        <p class="description">
+            Paste your email content below to detect phishing attempts.
+        </p>
+
+        <textarea id="emailText"
+            placeholder="Paste your email content here..."></textarea>
+
+        <button type="button" id="analyzeBtn" onclick="analyzeEmail()">
+            Analyze Email
+        </button>
+
+        <div id="result" class="result hidden">
+            <h3 id="prediction"></h3>
+            <p id="message"></p>
+        </div>
+    </main>
+
+    <section class="card metrics">
+        <h2>Model Performance</h2>
+
+        <div class="accuracy">
+            <h3>83.33%</h3>
+            <p>Model Accuracy</p>
+        </div>
+
+        <h3 class="graph-title">Confusion Matrix</h3>
+
+        <img
+            src="{{ url_for('static', filename='confusion_matrix.png') }}"
+            alt="Phishing Email Detection Confusion Matrix"
+            class="confusion-graph"
+        >
+
+        <p class="note">
+            Evaluation performed on a small test dataset of 6 emails.
+            Results are preliminary and may not represent real-world performance.
+        </p>
+    </section>
+
+    <footer>
+        <p>Phishing Email Detection System | Machine Learning Project</p>
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

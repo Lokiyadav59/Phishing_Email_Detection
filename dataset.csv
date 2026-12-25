@@ -1,0 +1,31 @@
+text,label
+"Congratulations! You won a free gift. Click here to claim your prize immediately.",phishing
+"Your bank account is blocked. Verify your details using this link now.",phishing
+"Urgent! Your account will be suspended. Update your password immediately.",phishing
+"You have won a lottery. Send your bank details to receive the money.",phishing
+"Your package is waiting. Pay a small fee using this suspicious link.",phishing
+"Click here to verify your account and avoid permanent suspension.",phishing
+"Your payment failed. Enter your card details to try again.",phishing
+"Claim your free reward now. Limited time offer!",phishing
+"Dear customer, unusual activity detected. Verify your login immediately.",phishing
+"Your email storage is full. Click this link to upgrade your account.",phishing
+"Send your password to confirm your identity.",phishing
+"Your tax refund is ready. Submit your personal details now.",phishing
+"Congratulations! You are selected for a cash reward. Claim now.",phishing
+"Your account has a security issue. Click the link to fix it.",phishing
+"Update your banking information immediately to avoid account closure.",phishing
+"Hello, please find the meeting agenda attached for tomorrow's discussion.",safe
+"Your monthly bank statement is now available in your account.",safe
+"Thank you for registering. Welcome to our online learning platform.",safe
+"Your order has been shipped and will arrive within three business days.",safe
+"Hi team, please review the project report before Friday.",safe
+"Your appointment is confirmed for Monday at 10 AM.",safe
+"Thank you for contacting customer support. We will respond shortly.",safe
+"Your subscription renewal was completed successfully.",safe
+"Please find the invoice attached for your recent purchase.",safe
+"Your course completion certificate is ready to download from the official portal.",safe
+"Hello, the office meeting has been rescheduled to 2 PM.",safe
+"Your password was changed successfully. Contact support if this was not you.",safe
+"Thank you for your application. We will review your resume.",safe
+"Your payment receipt is available in your account dashboard.",safe
+"Please attend the scheduled training session tomorrow.",safe
